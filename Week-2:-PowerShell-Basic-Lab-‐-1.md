@@ -24,18 +24,21 @@
 
 ***
 
-* 3 - 3 - Show me what classes there is of Win32 library that starts with net
-> Get-WmiObject -___ | Where-Object { ___ -ilike "Win32_ ___" } | ___
-> Get-WmiObject -List | Where-Object {$_.Name -like "Win32_Net*"} | Sort-Object Name | Select-Object Name
+* 3 - Show me what classes there is of Win32 library that starts with net
+* 4 - Sort Alphabetically
+> `Get-WmiObject -List | Where-Object { $_.Name -like "Win32_Net*" } | Sort-Object Name | Select-Object Name`
 
 ***
 
+<img width="701" height="314" alt="image" src="https://github.com/user-attachments/assets/d19b5223-30ed-407b-897f-4da91d2a096e" />
 
 
 ***
 
-* 4 - Sort alphabetically
-> 
+* 5 - Get DHCP Server IP 
+* 6 - Hide the table headers
+> `Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled=True" | Select-Object DHCPServer`
+
 
 ***
 
