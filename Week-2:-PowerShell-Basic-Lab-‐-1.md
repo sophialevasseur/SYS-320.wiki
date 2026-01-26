@@ -16,16 +16,17 @@
 ***
 
 * 2 - Get IPv4 PrefixLength from Ethernet Interface
-> 
+> `(Get-NetIPAddress -AddressFamily IPv4).PrefixLength`
 
 ***
 
-
+<img width="738" height="135" alt="image" src="https://github.com/user-attachments/assets/edff4fd9-fd8a-4824-80bc-c55c391f186c" />
 
 ***
 
 * 3 - 3 - Show me what classes there is of Win32 library that starts with net
-> 
+> Get-WmiObject -___ | Where-Object { ___ -ilike "Win32_ ___" } | ___
+> Get-WmiObject -List | Where-Object {$_.Name -like "Win32_Net*"} | Sort-Object Name | Select-Object Name
 
 ***
 
