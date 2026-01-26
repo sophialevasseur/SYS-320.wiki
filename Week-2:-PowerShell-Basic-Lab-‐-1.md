@@ -36,18 +36,17 @@
 ***
 
 * 5 - Get DHCP Server IP 
-* 6 - Hide the table headers
 > `Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled=True" | Select-Object DHCPServer`
 
 
 ***
 
-
+<img width="713" height="268" alt="image" src="https://github.com/user-attachments/assets/54f535c1-3706-41a3-a1e7-e6b57671143c" />
 
 ***
 
-
-
+* 6 - Hide the table headers
+> `Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled=True" | Select-Object DHCPServer | Format-Table -HideTableHeaders`
 
 
 
