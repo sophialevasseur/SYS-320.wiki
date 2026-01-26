@@ -48,5 +48,22 @@
 * 6 - Hide the table headers
 > `Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled=True" | Select-Object DHCPServer | Format-Table -HideTableHeaders`
 
+***
+
+<img width="867" height="184" alt="image" src="https://github.com/user-attachments/assets/48f99760-3366-4e66-a822-812f85da1618" />
+
+***
+
+* 7 - Get DNS Server IPs for Ethernet interface and only display the first one
+> `(Get-DnsClientServerAddress -InterfaceAlias "Ethernet" -AddressFamily IPv4).ServerAddresses[0]`
+
+***
+
+
+
+***
+
+
+# 
 
 
