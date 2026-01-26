@@ -59,11 +59,22 @@
 
 ***
 
-
+<img width="639" height="146" alt="image" src="https://github.com/user-attachments/assets/249f7be8-9249-48d2-a0dd-82e301b683a5" />
 
 ***
 
 
-# 
+# Part 2: Directory Listings
+
+***
+
+* 8 - List all the files in your working directory
+
+
+* 9 - Create a folder called "outfolder" if it does not already exists
+
+* 10 - List all the files in your working directory
+
+* 11 - Without changing the directory (do your operations recursively without getting into the child directory), find every .csv file and change their extensions to .log. Then,**** recursively display all the files 
 
 
