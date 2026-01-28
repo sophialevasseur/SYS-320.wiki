@@ -158,9 +158,15 @@
 
 ***
 
+### Student Notes
+* 
+
 ## Dot notation
 * Helps call functions from other script files
 * After dot notation, the functions in the other script files can be used in the current script file.
+
+### Student Notes
+* 
 
 
 
