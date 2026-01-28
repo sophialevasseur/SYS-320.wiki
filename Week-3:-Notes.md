@@ -11,7 +11,8 @@
 ***
 
 ### Student Notes
-* 
+* if/else has parts of the os as well
+* os redirects the input to the output
 
 ## PowerShell checking empty/null
 
@@ -22,7 +23,7 @@
 ***
 
 ### Student Notes
-* 
+* You can chck if something is null with get null
 
 ## String Comparisons with -like
 
@@ -31,7 +32,8 @@
 ***
 
 ### Student Notes
-* 
+* like and ilike are the same
+* it can be case sensitive though
 
 ## Wildcard Characters
 * "*" - Match zero or more characters
@@ -62,7 +64,8 @@
 > [bc]ook doesn't match hook
 
 ### Student Notes
-* 
+* * is not a regular character
+* wild card characters can be used with things such as like
 
 ## Regex & -match & Contains
 * -match checks if string contains regex:
@@ -71,7 +74,11 @@
 * contains checks if a value is in a collection
 
 ### Student Notes
-* 
+* more advanced
+* look for patterns beyond our abilities
+* "regular expressions"
+* a digit that repeats itself more than two times (3-4 times)
+* contain looks into an array
 
 # Part 2: Arrays
 ## Array Initialization and Count
@@ -85,7 +92,7 @@
 ***
 
 ### Student Notes
-* 
+* can initialize using commas
 
 ## Array Access
 
@@ -103,7 +110,7 @@
 ***
 
 ### Student Notes
-* 
+* can happen in different ways in PowerShell
 
 ## Array Access and Update
 
@@ -114,7 +121,8 @@
 ***
 
 ### Student Notes
-* 
+* You can update items
+* Arrays are list objects in PowerShell
 
 ## Array –join, -contains, -in
 
@@ -125,7 +133,11 @@
 ***
 
 ### Student Notes
-* 
+* -join '-' will list conect a list using dashes
+* Whenever the $ and () pop up, everything inside the brackets runs first. (PEMDAS)
+* PowerShell tries to understand you
+* cmdlet returns an object list of objects (from week 2 notes)
+
 
 ## [pscustomobject]
 
@@ -135,8 +147,6 @@
 
 ***
 
-### Student Notes
-* 
 
 # Part 3: Funtions
 ## Function Definition
@@ -148,7 +158,7 @@
 ***
 
 ### Student Notes
-* 
+* splits the given text from the line break
 
 ## Function Call 
 
@@ -158,21 +168,6 @@
 
 ***
 
-### Student Notes
-* 
-
 ## Dot notation
 * Helps call functions from other script files
 * After dot notation, the functions in the other script files can be used in the current script file.
-
-### Student Notes
-* 
-
-
-
-
-
-
-
-
-
