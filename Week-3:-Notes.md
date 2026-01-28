@@ -10,6 +10,9 @@
 
 ***
 
+### Student Notes
+* 
+
 ## PowerShell checking empty/null
 
 ***
@@ -18,11 +21,17 @@
 
 ***
 
+### Student Notes
+* 
+
 ## String Comparisons with -like
 
 <img width="970" height="398" alt="image" src="https://github.com/user-attachments/assets/51678e46-6b1a-4fb1-9f0a-13967d625a60" />
 
 ***
+
+### Student Notes
+* 
 
 ## Wildcard Characters
 * "*" - Match zero or more characters
@@ -52,11 +61,17 @@
 
 > [bc]ook doesn't match hook
 
+### Student Notes
+* 
+
 ## Regex & -match & Contains
 * -match checks if string contains regex:
 > 'book' -match 'oo’ => returns true
 
 * contains checks if a value is in a collection
+
+### Student Notes
+* 
 
 # Part 2: Arrays
 ## Array Initialization and Count
@@ -68,6 +83,9 @@
 <img width="625" height="385" alt="image" src="https://github.com/user-attachments/assets/baf64226-0b4e-4899-976d-fc7c770fae86" />
 
 ***
+
+### Student Notes
+* 
 
 ## Array Access
 
@@ -84,6 +102,9 @@
 
 ***
 
+### Student Notes
+* 
+
 ## Array Access and Update
 
 ***
@@ -91,6 +112,9 @@
 <img width="715" height="289" alt="image" src="https://github.com/user-attachments/assets/3a60ef3f-7f10-44ba-bbf4-12493f3d175c" />
 
 ***
+
+### Student Notes
+* 
 
 ## Array –join, -contains, -in
 
@@ -100,6 +124,9 @@
 
 ***
 
+### Student Notes
+* 
+
 ## [pscustomobject]
 
 ***
@@ -108,14 +135,20 @@
 
 ***
 
+### Student Notes
+* 
+
 # Part 3: Funtions
-##Function Definition
+## Function Definition
 
 ***
 
 <img width="1000" height="495" alt="image" src="https://github.com/user-attachments/assets/b2092f57-1392-4b21-b10a-b76bb947d1f2" />
 
 ***
+
+### Student Notes
+* 
 
 ## Function Call 
 
