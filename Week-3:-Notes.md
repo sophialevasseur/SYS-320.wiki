@@ -40,8 +40,94 @@
 > 12`*4 matches 12*4
 > 12`*4 doesn't match 1234
 
+* [ ] - Match a range of characters
 
+> [a-l]ook matches book, cook, and look
 
+> [a-l]ook doesn't match took
+
+* [ ] - Match specific characters
+
+> [bc]ook matches book and cook
+
+> [bc]ook doesn't match hook
+
+## Regex & -match & Contains
+* -match checks if string contains regex:
+> 'book' -match 'oo’ => returns true
+
+* contains checks if a value is in a collection
+
+# Part 2: Arrays
+## Array Initialization and Count
+* @ sign is used to define arrays and collections
+* Count gives number of elements
+
+***
+
+<img width="625" height="385" alt="image" src="https://github.com/user-attachments/assets/baf64226-0b4e-4899-976d-fc7c770fae86" />
+
+***
+
+## Array Access
+
+***
+
+<img width="945" height="342" alt="image" src="https://github.com/user-attachments/assets/8b576aef-b0aa-4e2c-9edb-76ed47f5b37a" />
+
+***
+<img width="690" height="398" alt="image" src="https://github.com/user-attachments/assets/f6ebe820-ee19-4fe6-907e-fd55817bfa58" />
+
+***
+
+<img width="961" height="466" alt="image" src="https://github.com/user-attachments/assets/a389e6c1-a276-499c-be8d-ab2558292f2e" />
+
+***
+
+## Array Access and Update
+
+***
+
+<img width="715" height="289" alt="image" src="https://github.com/user-attachments/assets/3a60ef3f-7f10-44ba-bbf4-12493f3d175c" />
+
+***
+
+## Array –join, -contains, -in
+
+***
+
+<img width="858" height="407" alt="image" src="https://github.com/user-attachments/assets/8c34a68b-fe8f-4971-ba93-699fe87e9182" />
+
+***
+
+## [pscustomobject]
+
+***
+
+<img width="684" height="483" alt="image" src="https://github.com/user-attachments/assets/163ede22-4b42-441f-a30e-535f9aa8cc97" />
+
+***
+
+# Part 3: Funtions
+##Function Definition
+
+***
+
+<img width="1000" height="495" alt="image" src="https://github.com/user-attachments/assets/b2092f57-1392-4b21-b10a-b76bb947d1f2" />
+
+***
+
+## Function Call 
+
+***
+
+<img width="984" height="487" alt="image" src="https://github.com/user-attachments/assets/d6961f40-330b-42ab-904d-57dd882078a5" />
+
+***
+
+## Dot notation
+* Helps call functions from other script files
+* After dot notation, the functions in the other script files can be used in the current script file.
 
 
 
