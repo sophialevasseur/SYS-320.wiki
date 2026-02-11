@@ -1,4 +1,4 @@
-# Part 1: INvoke Web Request: 
+# Part 1: Invoke Web Request: 
 ## Scraping Links
 * Link Properties: 
 > innerText
