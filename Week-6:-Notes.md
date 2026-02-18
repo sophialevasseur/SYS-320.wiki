@@ -9,11 +9,22 @@
 * ….
 * $Prompt += "n – Exit`n"
 
+## Notes: 
+* can start and add to a string, then eventually run it 
+
 # While Loops
 <img width="654" height="294" alt="image" src="https://github.com/user-attachments/assets/f21344fa-b750-455b-a8e5-157d1e5d8d38" />
 
+## Notes: 
+* calls the functions within
+
 # Function Calls
 * The menu loops can have great complexity , in order to obtain modularity, reusability, and maintainability it is recommended to have functions at a separate script file.
+
+## Notes: 
+* USE A join-path to call function from main method
+* keeps you more structured, script can be reused
+* once you have returned the results, put the whole thing into parathasis and feed it into the right host
 
 ***
 <img width="480" height="200" alt="image" src="https://github.com/user-attachments/assets/36e6ae99-56bd-4fc6-ac0b-a2ab4b9d0ba7" />
@@ -38,6 +49,9 @@
 <img width="638" height="406" alt="image" src="https://github.com/user-attachments/assets/48ee1a1a-05ee-4156-8774-ceb655f5468e" />
 
 ***
+## Notes: 
+* A secure string is encrypted text, immediately deleted wherever it has been used
+* check the inputs
 
 # Convert Plain Text to Secure String
 
@@ -53,7 +67,6 @@
 <img width="722" height="237" alt="image" src="https://github.com/user-attachments/assets/4cb42e8b-bf8a-4a50-bde6-ec704d43be2f" />
 
 ***
-
 
 
 
