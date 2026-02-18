@@ -1,7 +1,7 @@
-# Turn to Menu
+# Turn to Menu Notes:
 
-## Prompt Strings
-* # `n is for line breaks in a string
+# Prompt Strings
+* hashtag (#) `n is for line breaks in a string
 * $Prompt = "`n"
 * $Prompt += "Please choose your operation:`n“
 * $Prompt += "1 – Option 1`n"
