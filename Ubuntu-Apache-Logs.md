@@ -57,9 +57,53 @@
 
 ***
 
+  * Create page1.html & page2.html with the following content:
 
+***
+<img width="401" height="283" alt="image" src="https://github.com/user-attachments/assets/9bd757f5-ba0b-444f-93b7-941b233b5688" />
 
+***
+<img width="449" height="279" alt="image" src="https://github.com/user-attachments/assets/86359e7e-61fc-441a-82d7-7f7efa131ed8" />
 
+***
+
+9. Browse through your pages from your web browser by clicking on the links a few times (this will create logs):
+
+***
+<img width="415" height="224" alt="image" src="https://github.com/user-attachments/assets/e7c93b10-a8ef-4b20-9326-ede7ec27d6ce" />
+
+***
+
+10. Let's install curl
+    * `sudo apt-get install curl`
+
+***
+<img width="557" height="358" alt="image" src="https://github.com/user-attachments/assets/00a4b8d2-5a44-4f33-b808-e0c4458b5aef" />
+
+***
+
+11. Access to your web page using curl:
+
+***
+<img width="375" height="257" alt="image" src="https://github.com/user-attachments/assets/5ae4ceea-7af2-4204-8c20-20046ee1726c" />
+
+***
+
+12. Lets create a script called basic_access_intruder.bash that will access to the web page 20 times in a row:
+    * Create the basic_access_intruder.bash file in week11 directory of your working directory
+      a. It will have a for loop that will execute 20 times.
+
+      b. In your for loop, call curl (from the screenshot above but with your ip address)
+
+    * Deliverable-2: Share screenshot of the contents of your basic_access_intruder.bash and screenshot of it running like one below:
+
+***
+<img width="438" height="297" alt="image" src="https://github.com/user-attachments/assets/3b506a9c-0c54-4e73-9bc3-e0de3bc75240" />
+
+***
+<img width="490" height="244" alt="image" src="https://github.com/user-attachments/assets/4a64a23f-21e6-4d6e-88de-b1fda7f89bef" />
+
+***
 
 
 
