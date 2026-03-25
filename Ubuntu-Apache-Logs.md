@@ -105,9 +105,40 @@
 
 ***
 
+# Accessing Ubuntu Apache Logs:
+1. Your Apache logs will be under /var/log/apache2/
+
+***
+<img width="422" height="103" alt="image" src="https://github.com/user-attachments/assets/e3c0b9de-df89-4191-a571-02692eb94abf" />
+
+***
+
+2. You can use cat, tail, head and similar terminal commands to obtain the contents of a file
+
+***
+
+***
+
+3. You can use grep, awk and similar commands to filter the contents of a file
+
+***
+
+***
+
+* Deliverable 3:  Utilizing a series of pipes (using "|") with cut, grep, and trim to display only IP address and page name, for records that indicate access to page2.html. Share a screenshot of the contents of your bash file and a screenshot of your script running the one below (but for page2.html):
+
+***
+<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/09a42f90-cb8b-4f7a-849e-06ea26fd015d" />
+
+***
+
+# Function Processing Ubuntu Apache Logs: 
+
+* Deliverable-4: Create a function that is called pageCount. This function will return how many times each page was accessed. Share a screenshot of your script. Share a screenshot of your script running like the one below:
 
 
+***
+<img width="439" height="386" alt="image" src="https://github.com/user-attachments/assets/3ee978e5-045e-4ed9-85f2-ab7664fde9d0" />
 
-
-
+***
 
