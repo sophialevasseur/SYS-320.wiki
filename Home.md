@@ -22,7 +22,7 @@
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | [Google Remote Desktop Access](https://github.com/sophialevasseur/SYS-320/wiki/Google-Remote-Desktop-Access) | 
+| --- | --- | [Week 1 Notes](url) | --- | [Google Remote Desktop Access](https://github.com/sophialevasseur/SYS-320/wiki/Google-Remote-Desktop-Access) | 
 
 ## Week 2: 
 
@@ -34,76 +34,76 @@
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 3 Notes](url) | --- | --- |
 
 ## Week 4: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 4 Notes](url) | --- | --- |
 
 ## Week 5: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 5 Notes](url) | --- | --- |
 
 ## Week 6: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 6 Notes](url) | --- | --- |
 
 ## Week 7: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 7 Notes](url) | --- | --- |
 
 ## Week 8: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 8 Notes](url) | --- | --- |
 
 ## Week 9: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 9 Notes](url) | --- | --- |
 
 ## Week 10: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 10 Notes](url) | --- | --- |
 
 ## Week 11: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 11 Notes](url) | --- | --- |
 
 ## Week 12: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 12 Notes](url) | --- | --- |
 
 ## Week 13: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 13 Notes](url) | --- | --- |
 
 ## Week 14: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 14 Notes](url) | --- | --- |
 
 ## Week 15: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 15 Notes](url) | --- | --- |
