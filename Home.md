@@ -22,7 +22,7 @@
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | [Google Remote Desktop Access](url) | 
+| --- | --- | --- | --- | [Google Remote Desktop Access](https://github.com/sophialevasseur/SYS-320/wiki/Google-Remote-Desktop-Access) | 
 
 ## Week 2: 
 
