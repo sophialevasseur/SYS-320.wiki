@@ -28,7 +28,7 @@
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- |
+| --- | --- | [Week 2 Notes](https://github.com/sophialevasseur/SYS-320/wiki/Week-2:-Notes) | --- | --- |
 
 ## Week 3: 
 
