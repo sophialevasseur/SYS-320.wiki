@@ -22,88 +22,88 @@
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 1 Notes](url) | --- | [Google Remote Desktop Access](https://github.com/sophialevasseur/SYS-320/wiki/Google-Remote-Desktop-Access) | 
+| PS + Bash | Intro and setups for both Windows and Linux devices | [Week 1 Notes](url) | --- | [Google Remote Desktop Access](https://github.com/sophialevasseur/SYS-320/wiki/Google-Remote-Desktop-Access) | 
 
 ## Week 2: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 2 Notes](https://github.com/sophialevasseur/SYS-320/wiki/Week-2:-Notes) | --- | --- |
+| PS | Cmdlets and Members | [Week 2 Notes](https://github.com/sophialevasseur/SYS-320/wiki/Week-2:-Notes) | --- | --- |
 
 ## Week 3: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 3 Notes](url) | --- | --- |
+| PS | Flow Control | [Week 3 Notes](url) | --- | --- |
 
 ## Week 4: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 4 Notes](url) | --- | --- |
+| PS | Access to File Content | [Week 4 Notes](url) | --- | --- |
 
 ## Week 5: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 5 Notes](url) | --- | --- |
+| PS | Web Scraping | [Week 5 Notes](url) | --- | --- |
 
 ## Week 6: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 6 Notes](url) | --- | --- |
+| PS- | Menus and Input Validation | [Week 6 Notes](url) | --- | --- |
 
 ## Week 7: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 7 Notes](url) | --- | --- |
+| PS | Scheduled Email Reports | [Week 7 Notes](url) | --- | --- |
 
 ## Week 8: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 8 Notes](url) | --- | --- |
+| No Class | Take Home Midterm | [Week 8 Notes](url) | --- | --- |
 
 ## Week 9: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 9 Notes](url) | --- | --- |
+| No Class | Spring Break | [Week 9 Notes](url) | --- | --- |
 
 ## Week 10: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 10 Notes](url) | --- | --- |
+| Bash | Linux Bash Basics | [Week 10 Notes](url) | --- | --- |
 
 ## Week 11: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 11 Notes](url) | --- | --- |
+| Bash | Access to File Content | [Week 11 Notes](url) | --- | --- |
 
 ## Week 12: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 12 Notes](url) | --- | --- |
+| Bash | Flow Control | [Week 12 Notes](url) | --- | --- |
 
 ## Week 13: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 13 Notes](url) | --- | --- |
+| Bash | Web Scraping and Processing | [Week 13 Notes](url) | --- | --- |
 
 ## Week 14: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 14 Notes](url) | --- | --- |
+| Bash | Input Validation and User-Friendly Functions | [Week 14 Notes](url) | --- | --- |
 
 ## Week 15: 
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | [Week 15 Notes](url) | --- | --- |
+| No Class | Scheduled Email Reports | [Week 15 Notes](url) | --- | --- |
