@@ -22,7 +22,7 @@
 
 | Class | Subject | Notes | Class Activity | Lab |
 | --- | --- | --- | --- | --- | 
-| --- | --- | --- | --- | --- | 
+| --- | --- | --- | --- | [Google Remote Desktop Access](url) | 
 
 ## Week 2: 
 
