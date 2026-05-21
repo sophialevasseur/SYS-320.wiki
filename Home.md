@@ -18,92 +18,21 @@
   * https://www.champlain.edu/academics/library 
 
 # Table of Contents
-## Week 1:
 
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| PS + Bash | Intro and setups for both Windows and Linux devices | [Week 1 Notes](url) | --- | [Google Remote Desktop Access](https://github.com/sophialevasseur/SYS-320/wiki/Google-Remote-Desktop-Access) | 
-
-## Week 2: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| PS | Cmdlets and Members | [Week 2 Notes](https://github.com/sophialevasseur/SYS-320/wiki/Week-2:-Notes) | --- | --- |
-
-## Week 3: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| PS | Flow Control | [Week 3 Notes](url) | --- | --- |
-
-## Week 4: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| PS | Access to File Content | [Week 4 Notes](url) | --- | --- |
-
-## Week 5: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| PS | Web Scraping | [Week 5 Notes](url) | --- | --- |
-
-## Week 6: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| PS- | Menus and Input Validation | [Week 6 Notes](url) | --- | --- |
-
-## Week 7: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| PS | Scheduled Email Reports | [Week 7 Notes](url) | --- | --- |
-
-## Week 8: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| No Class | Take Home Midterm | [Week 8 Notes](url) | --- | --- |
-
-## Week 9: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| No Class | Spring Break | [Week 9 Notes](url) | --- | --- |
-
-## Week 10: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| Bash | Linux Bash Basics | [Week 10 Notes](url) | --- | --- |
-
-## Week 11: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| Bash | Access to File Content | [Week 11 Notes](url) | --- | --- |
-
-## Week 12: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| Bash | Flow Control | [Week 12 Notes](url) | --- | --- |
-
-## Week 13: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| Bash | Web Scraping and Processing | [Week 13 Notes](url) | --- | --- |
-
-## Week 14: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| Bash | Input Validation and User-Friendly Functions | [Week 14 Notes](url) | --- | --- |
-
-## Week 15: 
-
-| Class | Subject | Notes | Class Activity | Lab |
-| --- | --- | --- | --- | --- | 
-| No Class | Scheduled Email Reports | [Week 15 Notes](url) | --- | --- |
+| Week | Class | Subject | Notes | Class Activity | Lab |
+| --- | --- | --- | --- | --- | --- | 
+| 1 | PS + Bash | Intro and setups for both Windows and Linux devices | [Week 1 Notes](url) | --- | [Google Remote Desktop Access](https://github.com/sophialevasseur/SYS-320/wiki/Google-Remote-Desktop-Access) | 
+| 2 | PS | Cmdlets and Members | [Week 2 Notes](https://github.com/sophialevasseur/SYS-320/wiki/Week-2:-Notes) | --- | --- |
+| 3 | PS | Flow Control | [Week 3 Notes](url) | --- | --- | 
+| 4 | PS | Access to File Content | [Week 4 Notes](url) | --- | --- |
+| 5 | PS | Web Scraping | [Week 5 Notes](url) | --- | --- |
+| 6 | PS- | Menus and Input Validation | [Week 6 Notes](url) | --- | --- |
+| 7 | PS | Scheduled Email Reports | [Week 7 Notes](url) | --- | --- |
+| 8 | No Class | Take Home Midterm | [Week 8 Notes](url) | --- | --- |
+| 9 | No Class | Spring Break | [Week 9 Notes](url) | --- | --- |
+| 10 | Bash | Linux Bash Basics | [Week 10 Notes](url) | --- | --- |
+| 11 | Bash | Access to File Content | [Week 11 Notes](url) | --- | --- |
+| 12 | Bash | Flow Control | [Week 12 Notes](url) | --- | --- |
+| 13 | Bash | Web Scraping and Processing | [Week 13 Notes](url) | --- | --- |
+| 14 | Bash | Input Validation and User-Friendly Functions | [Week 14 Notes](url) | --- | --- |
+| 15 | No Class | Scheduled Email Reports | [Week 15 Notes](url) | --- | --- |
